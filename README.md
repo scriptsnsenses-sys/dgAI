@@ -54,6 +54,10 @@ Inference uses the official bfloat16 Transformers weights on CPU and may be slow
 
 See the [Converse 1.3 usage guide](./static/docs.html) for request examples, limits, and deployment notes. The model weights are not stored in this Git repository.
 
+### Deploy the Streamlit chat frontend
+
+Streamlit Community Cloud requires a Python entry point. Deploy the `converse-1.3` branch and set the main file to `streamlit/streamlit_app.py` (or use [this file URL](https://github.com/scriptsnsenses-sys/dgAI/blob/converse-1.3/streamlit/streamlit_app.py)). The frontend has its own lightweight `requirements.txt` and does not load model weights on Streamlit. Deploy the model API on Render (or another host with sufficient memory), then enter its base URL in the Streamlit sidebar, for example `https://your-service.onrender.com`. The API must be reachable from the public internet.
+
 ## 🤝 Contributing
 
 Interested in dgAI? You can help by:

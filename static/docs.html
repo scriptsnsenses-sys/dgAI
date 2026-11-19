@@ -233,6 +233,7 @@
       <h2 id="deployment">Deployment</h2>
       <p>Connect this branch to Render as a Blueprint using the included <code>render.yaml</code>. It downloads the official <code>dgAI202/Converse-1.3</code> snapshot (about 3.1 GB, including bfloat16 weights) and configures an 8 GB RAM instance plus a 5 GB persistent cache disk. These paid resources may increase your bill. Inference uses CPU, so generation speed depends on the instance.</p>
       <p class="note">For an existing manual service, choose an 8 GB RAM instance, attach a 5 GB disk at <code>/var/data</code>, and set <code>MODEL_REPO=dgAI202/Converse-1.3</code>, <code>MODEL_FILE=model.safetensors</code>, <code>MODEL_REVISION=29efcd5a8fd2f55b727f06a8b636fb825bcbd4b3</code>, <code>HF_HOME=/var/data/huggingface</code>, <code>HF_HUB_DISABLE_XET=1</code>, <code>MODEL_CONTEXT=32768</code>, and <code>MODEL_THREADS=2</code>. Replace any old GGUF-related settings. The persistent cache prevents repeat downloads, but the initial download still depends on network speed; under a minute is not guaranteed.</p>
+      <p>To host the chat UI on Streamlit Community Cloud, deploy <code>streamlit/streamlit_app.py</code> from the <code>converse-1.3</code> branch. The Streamlit app is a frontend and does not download the model; keep the model API on Render or another host with sufficient memory, then enter its base URL in the Streamlit sidebar.</p>
 
       <div class="footer"><span><b>Converse 1.3</b> · dgAI · Open weights, public beta</span><span>OpenAI + Anthropic compatible</span></div>
     </article>
