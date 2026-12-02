@@ -59,6 +59,10 @@ Your feedback, encouragement, and contributions motivate us to keep building.
 
 **From integrating intelligence to building intelligence.**
 
+**Note: The saftetensor file containing the actual model was very large and hit the Github file size limit. Hece you are requested to pull it from Hugging Face**
+
+[Hugging Face](https://huggingface.co/dgAI202/Converse-1.4)
+
 ---
 
 *Converse 1.4 — Developed by dgAI.*
